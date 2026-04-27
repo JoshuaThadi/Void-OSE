@@ -606,7 +606,7 @@ This setup transforms Windows 11 into a sleek Hyprland-inspired desktop environm
 <img width="100%" src="https://github.com/JoshuaThadi/Void-OSE/blob/main/assests/yourname-wind.png">
 <img width="100%" src="https://github.com/JoshuaThadi/Void-OSE/blob/main/assests/Screenshot%20(35).png" alt="Screenshot 35">
 <img width="100%" src="https://github.com/JoshuaThadi/Void-OSE/blob/main/assests/Screenshot%20(33).png" alt="Screenshot 33">
-<img width="100%" src="https://preview.redd.it/windows-11-v0-tq7ruf52ymue1.png?width=1080&crop=smart&auto=webp&s=c15edcf187b84098bedc59cabce521bbafbacb16" alt="Screenshot 33">
+<img width="100%" src="https://github.com/JoshuaThadi/Void-OSE/blob/main/assests/Desktop%20shot/window-ricing.png" alt="Screenshot 33">
 
 
 
